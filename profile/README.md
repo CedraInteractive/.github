@@ -1,34 +1,15 @@
-<img alt="CEDRA Interactive" src="https://raw.githubusercontent.com/CedraInteractive/.github/main/profile/assets/logo-dark.png" width="400">
+<img src="assets/header.svg" width="100%" alt="CEDRA Interactive, an independent game studio from Türkiye, est. 2025. The future's digital origin: creativity that builds its own foundation. Four games: GASTRO, One Line, Gunshot and Fineture.">
 
-&nbsp;
+<p align="center"><a href="https://cedrainteractive.com/work/gastro"><img src="assets/game-gastro.svg" width="50%" alt="GASTRO: a roguelike deckbuilder about cooking, played with ingredient cards. In development."></a><a href="https://cedrainteractive.com/work/one-line"><img src="assets/game-one-line.svg" width="50%" alt="One Line: a minimalist path puzzle, one line, every box. Released."></a><br><a href="https://cedrainteractive.com/work/gunshot"><img src="assets/game-gunshot.svg" width="50%" alt="Gunshot: a top-down dungeon crawler, on the engine we build ourselves. In development."></a><a href="https://cedrainteractive.com/work/fineture"><img src="assets/game-fineture.svg" width="50%" alt="Fineture: a pixel RPG played inside Discord, chat and your hero fights. Live."></a></p>
 
-### We build tools and games that push boundaries.
+<img src="assets/studio.svg" width="100%" alt="How we build. 01, our own engine: we build on an engine we make ourselves, so the tools bend to the game, not the other way around. 02, we watch how it plays: we measure how players actually move through the games, in real time, and let what we learn steer the design. The question we ask ourselves: quality, creativity, sincerity and integrity, why do they matter this much?">
 
-**CEDRA Interactive** is an indie studio from Turkey focused on game development, interactive experiences, and developer tooling.
-
----
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### Game Analytics
-[**Teliqos**](https://teliqos.io) — Lightweight, real-time analytics platform built for game developers. Track player behavior, monitor performance, and make data-driven decisions.
-
-<a href="https://github.com/CedraInteractive/teliqos-sdk-cpp"><img src="https://img.shields.io/badge/C++_SDK-Open_Source-2ea44f?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ SDK"></a>
-
-</td>
-<td width="50%" valign="top">
-
-#### Game Development
-Native C++ game engines and tooling — desktop and mobile. We care about performance, craft, and player experience.
-
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white" alt="Qt">
-
-</td>
-</tr>
-</table>
-
----
-
-<sub>Istanbul, Turkey &middot; <a href="https://cedrainteractive.com">cedrainteractive.com</a></sub>
+<p align="center">
+  <a href="https://cedrainteractive.com"><img src="assets/links/site.svg" height="38" alt="cedrainteractive.com"></a>
+  <a href="mailto:info@cedrainteractive.com"><img src="assets/links/mail.svg" height="38" alt="info@cedrainteractive.com"></a>
+  <br>
+  <a href="https://store.steampowered.com/curator/45651696"><img src="assets/links/steam.svg" height="38" alt="Steam"></a>
+  <a href="https://x.com/cedragames"><img src="assets/links/x.svg" height="38" alt="X: @cedragames"></a>
+  <a href="https://instagram.com/cedrainteractive"><img src="assets/links/instagram.svg" height="38" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/company/cedrainteractive"><img src="assets/links/linkedin.svg" height="38" alt="LinkedIn"></a>
+</p>
