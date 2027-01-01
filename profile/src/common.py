@@ -97,7 +97,7 @@ def card(w, h, body, *, label, faces, defs="", css="", radius=18, inset=0, backg
 </defs>
 <style>
 {style}
-  text {{ font-family: {SANS}; fill: {BONE}; }}
+  text {{ font-family: {SANS}; fill: {BONE}; text-rendering: geometricPrecision; }}
   .mono {{ font-family: {MONO}; }}
   .caps {{ text-transform: uppercase; letter-spacing: .2em; font-size: 11.5px; font-weight: 500; }}
   .subtle {{ fill: {SUBTLE}; }} .muted {{ fill: {MUTED}; }} .turq {{ fill: {TURQ}; }}
