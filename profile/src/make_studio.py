@@ -24,7 +24,7 @@ def values():
     out, frames = [], []
     size, mark, gap = 15, 11, 12
     widths = [mark + gap + text_width(v, size, weight=600) for v in VALUES]
-    space = (W - 80 - sum(widths)) / (len(VALUES) - 1)
+    space = (W - 86 - sum(widths)) / (len(VALUES) - 1)
     x = 40
     for i, (v, w) in enumerate(zip(VALUES, widths)):
         on, off = 100 * i / len(VALUES), 100 * (i + 1) / len(VALUES)

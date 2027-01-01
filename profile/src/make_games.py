@@ -7,7 +7,7 @@ from common import HAIR, MUTED, PANEL, SRC, SUBTLE, TURQ, card, image, text_widt
 
 # Cards sit two by two at 50% each, edge to edge; the transparent gutter is only on the inner sides, so the outer
 # edges line up with the header. Rows get a slightly smaller gutter: the line box under an inline image adds a few px.
-W, H, GX, GY = 500, 424, 8, 6
+W, H, GX, GY = 500, 432, 8, 6
 WIDE_W, WIDE_H, WIDE_COVER = 1000, 250, 452
 COVER_H, PAD = 252, 26
 EASE = "cubic-bezier(.16,1,.3,1)"
@@ -80,9 +80,9 @@ def svg(i, slug, title, status, genre, tagline, accent):
     rule = (f'<line x1="{x0}" y1="{ty}" x2="{x0 + cw}" y2="{ty}" stroke="{HAIR}"/>' if not wide else "")
     body = f"""  <g clip-path="url(#cover)">
     <g class="kb"><image href="{uri}" x="{x0}" y="{y0}" width="{cover_w}" height="{cover_h}" preserveAspectRatio="xMidYMid slice"/></g>
-    <rect x="{x0}" y="{y0}" width="{cover_w}" height="{cover_h}" fill="url(#veil)"/>
     <rect class="shine" x="{x0}" y="{y0}" width="{cover_w * .5:.0f}" height="{cover_h}" fill="url(#sheen)" style="animation-delay:{d0 + .3:.2f}s"/>
   </g>
+  <rect x="{x0}" y="{y0}" width="{cover_w + 2 * wide}" height="{cover_h}" fill="url(#veil)"/>
   {rule}
   <g class="fade" style="animation-delay:{d0:.2f}s">
     {dot}
