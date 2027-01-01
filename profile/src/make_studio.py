@@ -8,7 +8,7 @@ from make_games import wrap
 
 W, H = 1000, 640
 SCENE_H = 356
-EASE, POP = "cubic-bezier(.16,1,.3,1)", "cubic-bezier(.34,1.56,.64,1)"
+EASE = "cubic-bezier(.16,1,.3,1)"
 SYSTEMS = [  # x of the column, title, text
     (40, "CEDRA ID", "An optional account for our games. Your progress carries over from one device to another."),
     (524, "Analytics", "We measure how our games are played, and use the results in our design decisions."),
@@ -53,7 +53,6 @@ def svg():
   .lamp {{ transform-box: fill-box; transform-origin: center; animation: breathe 6s ease-in-out infinite alternate; }}
   .fade {{ animation: fade 1s {EASE} both; }}
   .draw {{ transform-box: fill-box; transform-origin: left; animation: draw 1.3s {EASE} both; }}
-  .node {{ transform-box: fill-box; transform-origin: center; animation: pop .6s {POP} both; }}
   .off {{ fill: {SUBTLE}; }} .off text {{ fill: {SUBTLE}; }}
   .lit {{ fill: {TURQ}; opacity: 0; animation-duration: {CYCLE}s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }}
   .lit text {{ fill: {TURQ}; }}
@@ -65,7 +64,6 @@ def svg():
   @keyframes breathe {{ from {{ opacity: .35; }} to {{ opacity: 1; }} }}
   @keyframes fade {{ from {{ opacity: 0; transform: translateY(8px); }} to {{ opacity: 1; transform: translateY(0); }} }}
   @keyframes draw {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
-  @keyframes pop {{ from {{ transform: scale(0); }} to {{ transform: scale(1); }} }}
   {frames}"""
     body = f"""  <g clip-path="url(#scene)">
     <g class="scene"><image href="{uri}" x="0" y="{SCENE_H - scene_h:.0f}" width="{W}" height="{scene_h:.0f}"/></g>
@@ -77,7 +75,6 @@ def svg():
   </g>
   {"".join(cols)}
   <line class="draw" x1="40" y1="540" x2="{W - 40}" y2="540" stroke="{HAIR}" style="animation-delay:.7s"/>
-  <path class="node" d="{plus(40, 540, 9)}" fill="{TURQ}" style="animation-delay:1.1s"/>
   {row}"""
     label = ("Systems we developed. " + " ".join(f"{t}: {x}" for _, t, x in SYSTEMS) + f" Our values: {', '.join(VALUES).lower()}.")
     return card(W, H, body, label=label, defs=defs, css=css, faces=[("sans", 400), ("sans", 500), ("sans", 600), ("sans", 700)])
